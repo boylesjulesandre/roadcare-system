@@ -1,0 +1,5 @@
+db.url=jdbc:mysql://localhost:3306/roadcare_db?serverTimezone=Asia/Manila
+# Change this to the MySQL application user you create locally.
+db.username=roadcare_app
+# Put your local database password here after copying this file to db.properties.
+db.password=CHANGE_ME
